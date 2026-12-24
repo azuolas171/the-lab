@@ -1,0 +1,55 @@
+THE LAB
+
+A horror game. Everybody in it is invented.
+
+Made with the Godot Engine, https://godotengine.org/license (licences/LICENSE.godot.txt)
+Online play: webrtc-native and the libraries in it (licences/)
+
+BODIES, MOVEMENT, PICTURES
+
+Bodies: MakeHuman (CC0), http://www.makehumancommunity.org
+Movement: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.
+
+Anatomy (organs.glb, cut_*.jpg, cut_*_h.png, flay_*, data/open.bin): made from BodyParts3D, (c) The Database Center for Life Science,
+licensed under CC Attribution-Share Alike 2.1 Japan (https://creativecommons.org/licenses/by-sa/2.1/jp/).
+Source: https://lifesciencedb.jp/bp3d/ , through https://github.com/Kevin-Mattheus-Moerman/BodyParts3D
+Changed: fitted to another body, simplified, smoothed, coloured, cut. These files are shared under the same licence.
+The blood is painted by tools/make_blood.py.
+
+WHERE THE SOUNDS COME FROM
+
+Nobody was hurt for these. The screams and the crying were acted for games and for free sound libraries.
+Everything was cut, cleaned and made equally loud by tools/make_voices.py. The untouched recordings are in tools/voices/.
+
+SCP - Containment Breach (Joonas Rikkonen "Regalis" and others), Creative Commons Attribution-ShareAlike 3.0
+  https://github.com/Regalis11/scpcb    http://creativecommons.org/licenses/by-sa/3.0/
+  Voice actors named in its credits: Aaron Mckee, Brendan Sussman, CDWinters, Graham Ruruku, Hunter, ItsDuke, Joshofsouls,
+  Moonstiee, SolidBaker, Tallfellow.
+  Used for: call0 call1 beg0 beg1 beg2 beg3 beg4 no0 dread0, whine0-7, howl0 howl2 howl3, scream6 scream7, sob3 sob4,
+  cough0 cough1, breath0-3, pain5 pain6 die2
+
+Space Station 13, /tg/station, Creative Commons Attribution-ShareAlike 3.0
+  https://github.com/tgstation/tgstation
+  Used for: scream0-5, pain0-4 pain7 die0 die1 die3 die4, cough2-4, gag0-2, crack0-2, pierce0-2, splat0-3, snore0-1 and the breaths before some lines
+  (snores and sighs voiced by sadboysuss), laugh0-3 (manlaugh1 and manlaugh2). And in it:
+  howl1: scream by Undefeatablesos, recorded by Niron3206, CC0
+  sob0: jacobmathiassen, https://freesound.org/people/jacobmathiassen/sounds/254869/, CC BY 4.0
+  sob1: scottemoil, https://freesound.org/people/scottemoil/sounds/263776/, CC0
+  sob2: qubodup, https://freesound.org/people/qubodup/sounds/200428/, CC BY 4.0
+  gasp0 gasp1: bacruz666 (freesound 341908) and nettoi (freesound 677540)
+  cough2-4: midwestdocumentary (722622), hadescolossus (701162), SoundDesignForYou (646656), CC0
+  splat4: ThefitzyG, https://freesound.org/people/ThefitzyG/sounds/414296/, CC0
+Space Station 14, https://github.com/space-wizards/space-station-14, Creative Commons Attribution-ShareAlike 3.0
+  Used for: scream8
+
+Kokoro-82M (hexgrad), a free speech model, Apache License 2.0, voice am_eric, run with sherpa-onnx
+  Spoke the lines in tools/voices/lines.txt. They were then made to tremble by tools/make_voices.py. No person said these.
+  Used for: beg5-12, call2-5, weak, relief, and every line with a room in its name (saw_beg0 and so on)
+
+  The same model with the voices am_michael, am_onyx, am_puck, bm_george, bm_lewis, am_fenrir and am_eric spoke the lines in
+  tools/voices/mad.txt: what the six mutter and shout to the walls (m1_ to m6_), horror0-3, wrath0-3, stalk0-3
+
+Freedoom, https://freedoom.github.io, BSD licence, see LICENSE-freedoom.txt
+  Used for: grunt, gurgle
+
+Everything else was made by tools/make_sounds.py.
