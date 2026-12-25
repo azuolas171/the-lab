@@ -1,8 +1,15 @@
 # The Lab
 
-![The corridor with the cells](corridor.jpg)
+![A player dressed as the butcher in the corridor with the cells](corridor.jpg)
 
-A horror game for Windows. You are the scientists of an abandoned psychiatric ward deep underground. Six invented test subjects live behind long glass windows. Alone or with friends, over the internet, with a code.
+A horror game for Windows. You are the scientists of an abandoned psychiatric ward deep underground. Eight invented test subjects live behind long glass windows, on three floors with 20 torture rooms. Alone or with friends, over the internet, with a code.
+
+- **Eight subjects** with a character, a memory and a sanity of their own. Drive one insane and let him out, and he hunts you.
+- **20 torture rooms**, 15 weapons in the armory, and finishers.
+- **A quest for every room.** Sell organs, buy the 20 outfits, earn five special guns.
+- **67 cameras**, a control room, an alarm, a lift, and a hangout with a fire and a TV.
+
+![The hangout, with a player dressed as the chemist](hangout.jpg)
 
 **Very violent: blood, torture, organs. For adults. Everybody in it is invented.**
 
