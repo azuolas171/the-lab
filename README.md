@@ -7,10 +7,13 @@ A horror game for Windows. You are the scientists of an abandoned psychiatric wa
 - **Eight subjects** with a face, a character, a memory and a sanity of their own. Drive one insane and let him out, and he hunts you.
 - **20 torture rooms**, 15 weapons in the armory, and finishers.
 - **A quest for every room.** Buy the 20 outfits, earn five special guns.
+- **The dead stay dead.** When a cell is empty, take the exit lift up to the street, grab somebody and bring him down in your van.
 - **An organ floor.** Keep organs on ice, stitch them up yourself with needle and silk, and sell them.
-- **75 cameras**, a control room, an alarm, a lift, and a hangout with a fire and a TV.
+- **81 cameras**, a control room, an alarm, a lift, and a hangout with a fire and a TV.
 
 ![The hangout, with a player dressed as the chemist](hangout.jpg)
+
+![The van on the street above the laboratory](street.jpg)
 
 ![The table where organs are cleaned, stitched and put on ice](organs.jpg)
 
