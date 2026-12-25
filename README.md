@@ -8,12 +8,21 @@ A horror game for Windows. You are the scientists of an abandoned psychiatric wa
 - **20 torture rooms**, 15 weapons in the armory, and finishers.
 - **A quest for every room.** Buy the 20 outfits, earn five special guns.
 - **The dead stay dead.** When a cell is empty, take the exit lift up to the street, grab somebody and bring him down in your van.
+- **Fourteen trap games.** Start the clock, and he must do something horrible to himself to be let go. Keep your word, or the others stop believing you.
+- **The police.** Whoever sees you take somebody runs off and calls them. Take his phone, change your clothes, or run.
+- **Surgery by hand.** Scalpel, bone saw, clamps, scissors, needle. A steady hand gives better organs.
 - **An organ floor.** Keep organs on ice, stitch them up yourself with needle and silk, and sell them.
 - **81 cameras**, a control room, an alarm, a lift, and a hangout with a fire and a TV.
 
 ![The hangout, with a player dressed as the chemist](hangout.jpg)
 
+![A trap game: his clock runs, and he has to cut himself free](games.jpg)
+
 ![The van on the street above the laboratory](street.jpg)
+
+![An officer looks for you on Mill Street](police.jpg)
+
+![Surgery by hand: the first cut along the dots](surgery.jpg)
 
 ![The table where organs are cleaned, stitched and put on ice](organs.jpg)
 

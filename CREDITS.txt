@@ -49,6 +49,11 @@ Kokoro-82M (hexgrad), a free speech model, Apache License 2.0, voice am_eric, ru
   The same model with the voices am_michael, am_onyx, am_puck, bm_george, bm_lewis, am_fenrir and am_eric spoke the lines in
   tools/voices/mad.txt: what the six mutter and shout to the walls (m1_ to m6_), horror0-3, wrath0-3, stalk0-3
 
+  The same model (first version, 0.19) with the voices am_adam, am_michael, bm_george and bm_lewis spoke the lines in
+  tools/voices/street.txt: the two officers (cop_..., cop2_...) and the witnesses (call_police0-3)
+  The same model with the voice bm_lewis spoke the tapes of the games (tape_*.ogg). tools/make_tapes.py made it deeper and put it on
+  an old cassette. It is a voice of our own, nobody's in particular.
+
 Freedoom, https://freedoom.github.io, BSD licence, see LICENSE-freedoom.txt
   Used for: grunt, gurgle
 
