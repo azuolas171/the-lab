@@ -13,9 +13,12 @@ A horror game for Windows. You are the scientists of an abandoned psychiatric wa
 - **The police.** Whoever sees you take somebody runs off and calls them. Take his phone, change your clothes, or run.
 - **Surgery by hand.** Scalpel, bone saw, clamps, scissors, needle. A steady hand gives better organs.
 - **An organ floor.** Keep organs on ice, stitch them up yourself with needle and silk, and sell them.
+- **Games for the breaks.** Pool, darts, blackjack, roulette, table football and chess in the hangout, against the computer or your friends. Only money of the game, never real money.
 - **100 cameras**, a control room, an alarm, a lift, and a hangout with a fire and a TV.
 
 ![The hangout, with a player dressed as the chemist](hangout.jpg)
+
+![Pool, chess, table football, roulette, blackjack and darts in the hangout](tables.jpg)
 
 ![Floor 5: fourteen rooms, fourteen games](floor5.jpg)
 
