@@ -6,6 +6,7 @@ A horror game for Windows. You are the scientists of an abandoned psychiatric wa
 
 - **Eight subjects** with a face, a character, a memory and a sanity of their own. Drive one insane and let him out, and he hunts you.
 - **20 torture rooms**, 15 weapons in the armory, and finishers.
+- **Damage stays.** Wounds, blood and missing parts are still there half an hour later. Only sewing heals, only washing cleans.
 - **A quest for every room.** Buy the 20 outfits, earn five special guns.
 - **The dead stay dead.** When a cell is empty, take the exit lift up to the street, grab somebody and bring him down in your van.
 - **Fourteen trap games**, on a floor of their own. Start the clock, and he must do something horrible to himself to be let go. Keep your word, or the others stop believing you.
